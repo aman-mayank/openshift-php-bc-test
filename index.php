@@ -1,4 +1,4 @@
-<body bgcolor='purple'>
+<body bgcolor='aqua'>
 
 <?php
 
